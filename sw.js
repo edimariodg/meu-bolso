@@ -1,6 +1,6 @@
 // Meu Bolso — service worker (funcionamento offline)
 // Ao publicar uma nova versão do app, aumente o número abaixo.
-const CACHE = 'meubolso-v1';
+const CACHE = 'meubolso-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
